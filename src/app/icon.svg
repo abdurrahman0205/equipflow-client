@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" fill="none">
+  <style>
+    .ef-ink { fill: #0D1B2A; }
+    @media (prefers-color-scheme: dark) {
+      .ef-ink { fill: #F4F6F9; }
+    }
+  </style>
+  <polygon class="ef-ink" points="56,16 124,16 154,68 140,92 68,92 81,70 123,70 110,40 70,40 44,82 70,104 124,104 111,126 56,126 16,82" />
+  <polygon fill="#0066FF" points="146,40 168,40 186,68 136,126 126,126 164,68" />
+  <polygon class="ef-ink" points="142,16 244,16 230,40 156,40" />
+  <polygon class="ef-ink" points="186,68 222,68 208,92 174,92 152,126 130,126" />
+</svg>
