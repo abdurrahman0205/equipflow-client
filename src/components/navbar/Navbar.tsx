@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import Logo from "@/assets/image/logo.svg";
+import ThemeChange from "./ThemeChange";
 
 const Navbar = () => {
   const navLinks = [
@@ -52,14 +53,15 @@ const Navbar = () => {
 
           {/* Right: Auth Actions */}
           <div className="flex items-center gap-3">
+            <ThemeChange />
             <Link
-              href="#"
+              href="sign-in"
               className="rounded-md px-3 py-1.5 text-sm font-medium text-neutral-200 transition-colors hover:bg-white/10 hover:text-white"
             >
               Sign in
             </Link>
             <Link
-              href="#"
+              href="/sign-up"
               className="rounded-md bg-[#0066FF] px-4 py-1.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#0052CC]"
             >
               Register

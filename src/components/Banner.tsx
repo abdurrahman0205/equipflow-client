@@ -87,7 +87,7 @@ const Banner = () => {
         >
           <path
             d="M0 0Q720 130 1440 0V120H0V0Z"
-            className="fill-white"
+            className="fill-background"
           />
         </svg>
       </div>
