@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+
+@keyframes navbar-scroll {
+  from {
+    background-color: transparent;
+    backdrop-filter: blur(0px);
+    border-bottom-color: transparent;
+    padding-block: 1.125rem;
+    /* py-4.5 */
+  }
+
+  to {
+    background-color: rgb(10 10 10 / 0.85);
+    /* bg-neutral-950/85 */
+    backdrop-filter: blur(12px);
+    border-bottom-color: rgb(255 255 255 / 0.1);
+    padding-block: 0.625rem;
+    /* py-2.5 */
+  }
+}
+
+.navbar-scroll-blend {
+  animation: navbar-scroll linear both;
+  animation-timeline: scroll(root block);
+  animation-range: 0px 90px;
+}
