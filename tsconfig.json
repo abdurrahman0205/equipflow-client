@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/app/(auth)/sign-in", "src/app/(auth)/sign-up"  ],
   "exclude": ["node_modules"]
 }
