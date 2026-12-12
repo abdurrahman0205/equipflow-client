@@ -52,7 +52,7 @@ const Banner = () => {
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
           <Link
             href="#"
-            className="inline-flex items-center justify-center rounded-full bg-[#0066FF] px-9 py-4 text-sm font-bold tracking-wide text-white shadow-lg transition-all duration-200 hover:scale-[1.02] hover:bg-[#0052CC]"
+            className="inline-flex items-center justify-center rounded-full px-9 py-4 text-sm font-bold tracking-wide shadow-lg transition-all duration-200 hover:scale-[1.02] bg-primary text-primary-foreground hover:bg-primary/90"
           >
             All Equipment
           </Link>
@@ -75,7 +75,7 @@ const Banner = () => {
 
       {/* Bottom Curved Cutout (Visible when scrolling down) */}
       <div
-        className="pointer-events-none absolute right-0 bottom-[-1px] left-0 z-10 w-full overflow-hidden leading-none"
+        className="pointer-events-none absolute right-0 -bottom-px left-0 z-10 w-full overflow-hidden leading-none"
         aria-hidden="true"
       >
         <svg

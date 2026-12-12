@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import Logo from "./Logo";
 
 const footerColumns = [
   {
@@ -90,12 +91,16 @@ const Footer = () => {
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           {/* Brand Wordmark */}
           <div className="mb-8">
-            <Link
+            {/* <Link
               href="#"
               className="text-xl font-bold tracking-tight text-white"
-            >
-              Wedio
-            </Link>
+            > */}
+              <Logo
+                showSubtitle={false}
+                iconClassName="h-7 text-white"
+                titleClassName="text-xl text-white"
+              />
+            {/* </Link> */}
           </div>
 
           {/* 5 Link Columns + Purple Subscribe Card */}

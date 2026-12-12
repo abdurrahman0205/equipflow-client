@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-import Logo from "@/assets/image/logo.svg";
+// import Logo from "@/assets/image/logo.svg";
 import ThemeChange from "./ThemeChange";
+import Logo from "../Logo";
 
 const Navbar = () => {
   const navLinks = [
@@ -17,23 +18,28 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           {/* Left: Logo + Nav Links */}
           <div className="flex items-center gap-10">
-            <Link href="#" className="group flex items-center gap-2.5">
-              <Image
+            {/* <Link href="#" className="group flex items-center gap-2.5"> */}
+              {/* <Image
                 src={Logo}
                 width={44}
                 height={24}
                 alt="EquipFlow Logo"
                 className="h-7 w-auto brightness-0 invert transition-transform duration-200 group-hover:scale-105"
+              /> */}
+              <Logo
+                iconClassName="text-white"
+                titleClassName="text-white"
+                subtitleClassName="text-neutral-300"
               />
-              <div className="leading-tight">
+              {/* <div className="leading-tight">
                 <p className="text-base font-extrabold tracking-tight text-white">
-                  Equip<span className="text-[#0066FF]">Flow</span>
+                  Equip<span className="text-primary">Flow</span>
                 </p>
-                <p className="text-[11px] font-medium text-neutral-300">
-                  Rent your need
+                <p className="text-[11px] font-medium tracking-wide text-neutral-300">
+                  Pro Gear on Demand
                 </p>
-              </div>
-            </Link>
+              </div> */}
+            {/* </Link> */}
 
             <nav aria-label="Main Navigation" className="hidden md:block">
               <ul className="flex items-center gap-6">
@@ -62,7 +68,7 @@ const Navbar = () => {
             </Link>
             <Link
               href="/sign-up"
-              className="rounded-md bg-[#0066FF] px-4 py-1.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#0052CC]"
+              className="rounded-md px-4 py-1.5 text-sm font-semibold shadow-xs transition-colors bg-primary text-primary-foreground hover:bg-primary/90"
             >
               Register
             </Link>

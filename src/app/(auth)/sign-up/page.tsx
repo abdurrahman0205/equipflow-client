@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-import Logo from "@/assets/image/logo.svg";
+// import Logo from "@/assets/image/logo.svg";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
+import Logo from "@/components/Logo";
 
 const SignUpPage = () => {
   return (
@@ -14,7 +15,7 @@ const SignUpPage = () => {
       <div className="flex flex-col justify-between px-6 py-8 sm:px-12 lg:px-16">
         {/* Brand Header */}
         <div>
-          <Link href="/" className="inline-flex items-center gap-2.5">
+          {/* <Link href="/" className="inline-flex items-center gap-2.5">
             <Image
               src={Logo}
               width={40}
@@ -25,7 +26,8 @@ const SignUpPage = () => {
             <span className="text-lg font-extrabold tracking-tight text-neutral-900 dark:text-white">
               Equip<span className="text-[#0066FF]">Flow</span>
             </span>
-          </Link>
+          </Link> */}
+          <Logo />
         </div>
 
         {/* Center Form Container */}
@@ -121,7 +123,7 @@ const SignUpPage = () => {
 
             <Button
               type="submit"
-              className="mt-1 h-11 w-full bg-[#0066FF] font-semibold text-white hover:bg-[#0052CC]"
+              className="mt-1 h-11 w-full font-semibold bg-primary text-primary-foreground hover:bg-primary/90"
             >
               Create Account
             </Button>

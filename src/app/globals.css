@@ -72,89 +72,404 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-:root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+/* ==========================================================================
+   COLOR THEMES (Switch anytime via <html data-theme="..."> in layout.tsx)
+   Available themes:
+   1. "leica-crimson"  (Default - Refined Crimson & Monochrome)
+   2. "volt-lime"      (High-contrast Lime & Carbon)
+   3. "terracotta"     (Industrial Copper & Warm Stone)
+   4. "arctic-cyan"    (Precision Tech Cyan & Navy)
+   5. "botanical-mint" (Clean Emerald & Deep Forest)
+   6. "solar-brass"    (Heavy Machinery Amber & Charcoal)
+   ========================================================================== */
+
+/* 1. DEFAULT / LEICA CRIMSON (Light — Refined Deep Crimson & Clean Neutral) */
+:root,
+[data-theme="leica-crimson"] {
+  --background: #ffffff;
+  --foreground: #111113;
+  --card: #f7f7f8;
+  --card-foreground: #111113;
+  --popover: #ffffff;
+  --popover-foreground: #111113;
+  --primary:#ef4444 ;
+    /* #b91c1c */
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #52525b;
+  --accent: #f4f4f5;
+  --accent-foreground: #991b1b;
+  --destructive: #e11d48;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #b91c1c;
+  --chart-1: #b91c1c;
+  --chart-2: #18181b;
+  --chart-3: #52525b;
+  --chart-4: #d97706;
+  --chart-5: #0284c7;
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar: #f7f7f8;
+  --sidebar-foreground: #111113;
+  --sidebar-primary: #b91c1c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f4f4f5;
+  --sidebar-accent-foreground: #991b1b;
+  --sidebar-border: #e4e4e7;
+  --sidebar-ring: #b91c1c;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+/* 1. DEFAULT / LEICA CRIMSON (Dark — Crisp Crimson & Obsidian) */
+.dark,
+.dark[data-theme="leica-crimson"] {
+  --background: #0d0d0d;
+  --foreground: #fafafa;
+  --card: #171717;
+  --card-foreground: #fafafa;
+  --popover: #171717;
+  --popover-foreground: #fafafa;
+  --primary: #ef4444;
+  --primary-foreground: #ffffff;
+  --secondary: #262626;
+  --secondary-foreground: #fafafa;
+  --muted: #262626;
+  --muted-foreground: #a3a3a3;
+  --accent: #2f1515;
+  --accent-foreground: #f87171;
+  --destructive: #fb7185;
+  --border: #262626;
+  --input: #262626;
+  --ring: #ef4444;
+  --chart-1: #ef4444;
+  --chart-2: #a3a3a3;
+  --chart-3: #525252;
+  --chart-4: #fbbf24;
+  --chart-5: #38bdf8;
+  --sidebar: #171717;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #ef4444;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2f1515;
+  --sidebar-accent-foreground: #f87171;
+  --sidebar-border: #262626;
+  --sidebar-ring: #ef4444;
+}
+
+/* 2. VOLT LIME (Light & Dark) */
+[data-theme="volt-lime"] {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --card: #f6f7f9;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #84cc16;
+  --primary-foreground: #09090b;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #52525b;
+  --accent: #ecfccb;
+  --accent-foreground: #365314;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #84cc16;
+  --sidebar: #f6f7f9;
+  --sidebar-foreground: #09090b;
+  --sidebar-primary: #84cc16;
+  --sidebar-primary-foreground: #09090b;
+  --sidebar-accent: #ecfccb;
+  --sidebar-accent-foreground: #365314;
+  --sidebar-border: #e4e4e7;
+  --sidebar-ring: #84cc16;
+}
+
+.dark[data-theme="volt-lime"] {
+  --background: #0b0d0e;
+  --foreground: #f4f4f6;
+  --card: #131618;
+  --card-foreground: #f4f4f6;
+  --popover: #131618;
+  --popover-foreground: #f4f4f6;
+  --primary: #c2f800;
+  --primary-foreground: #0b0d0e;
+  --secondary: #1c2023;
+  --secondary-foreground: #f4f4f6;
+  --muted: #1c2023;
+  --muted-foreground: #9ca3af;
+  --accent: #1f2912;
+  --accent-foreground: #c2f800;
+  --border: #23282c;
+  --input: #23282c;
+  --ring: #c2f800;
+  --sidebar: #131618;
+  --sidebar-foreground: #f4f4f6;
+  --sidebar-primary: #c2f800;
+  --sidebar-primary-foreground: #0b0d0e;
+  --sidebar-accent: #1f2912;
+  --sidebar-accent-foreground: #c2f800;
+  --sidebar-border: #23282c;
+  --sidebar-ring: #c2f800;
+}
+
+/* 3. TERRACOTTA COPPER (Light & Dark) */
+[data-theme="terracotta"] {
+  --background: #fcfaf8;
+  --foreground: #1c1917;
+  --card: #f5f1ed;
+  --card-foreground: #1c1917;
+  --popover: #fcfaf8;
+  --popover-foreground: #1c1917;
+  --primary: #e05a2b;
+  --primary-foreground: #ffffff;
+  --secondary: #efe9e3;
+  --secondary-foreground: #1c1917;
+  --muted: #efe9e3;
+  --muted-foreground: #57534e;
+  --accent: #ffedd5;
+  --accent-foreground: #9a3412;
+  --border: #e7e0d8;
+  --input: #e7e0d8;
+  --ring: #e05a2b;
+  --sidebar: #f5f1ed;
+  --sidebar-foreground: #1c1917;
+  --sidebar-primary: #e05a2b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ffedd5;
+  --sidebar-accent-foreground: #9a3412;
+  --sidebar-border: #e7e0d8;
+  --sidebar-ring: #e05a2b;
+}
+
+.dark[data-theme="terracotta"] {
+  --background: #12100e;
+  --foreground: #fafaf9;
+  --card: #1c1917;
+  --card-foreground: #fafaf9;
+  --popover: #1c1917;
+  --popover-foreground: #fafaf9;
+  --primary: #f97316;
+  --primary-foreground: #12100e;
+  --secondary: #292524;
+  --secondary-foreground: #fafaf9;
+  --muted: #292524;
+  --muted-foreground: #a8a29e;
+  --accent: #311b11;
+  --accent-foreground: #fb923c;
+  --border: #2c2623;
+  --input: #2c2623;
+  --ring: #f97316;
+  --sidebar: #1c1917;
+  --sidebar-foreground: #fafaf9;
+  --sidebar-primary: #f97316;
+  --sidebar-primary-foreground: #12100e;
+  --sidebar-accent: #311b11;
+  --sidebar-accent-foreground: #fb923c;
+  --sidebar-border: #2c2623;
+  --sidebar-ring: #f97316;
+}
+
+/* 4. ARCTIC CYAN (Light & Dark) */
+[data-theme="arctic-cyan"] {
+  --background: #ffffff;
+  --foreground: #090d16;
+  --card: #f3f6fa;
+  --card-foreground: #090d16;
+  --popover: #ffffff;
+  --popover-foreground: #090d16;
+  --primary: #0284c7;
+  --primary-foreground: #ffffff;
+  --secondary: #e2e8f0;
+  --secondary-foreground: #0f172a;
+  --muted: #f1f5f9;
+  --muted-foreground: #475569;
+  --accent: #e0f2fe;
+  --accent-foreground: #0369a1;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #0284c7;
+  --sidebar: #f3f6fa;
+  --sidebar-foreground: #090d16;
+  --sidebar-primary: #0284c7;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e0f2fe;
+  --sidebar-accent-foreground: #0369a1;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #0284c7;
+}
+
+.dark[data-theme="arctic-cyan"] {
+  --background: #080c12;
+  --foreground: #f1f5f9;
+  --card: #0f1622;
+  --card-foreground: #f1f5f9;
+  --popover: #0f1622;
+  --popover-foreground: #f1f5f9;
+  --primary: #22d3ee;
+  --primary-foreground: #080c12;
+  --secondary: #1e293b;
+  --secondary-foreground: #f1f5f9;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #0f293a;
+  --accent-foreground: #22d3ee;
+  --border: #1e293b;
+  --input: #1e293b;
+  --ring: #22d3ee;
+  --sidebar: #0f1622;
+  --sidebar-foreground: #f1f5f9;
+  --sidebar-primary: #22d3ee;
+  --sidebar-primary-foreground: #080c12;
+  --sidebar-accent: #0f293a;
+  --sidebar-accent-foreground: #22d3ee;
+  --sidebar-border: #1e293b;
+  --sidebar-ring: #22d3ee;
+}
+
+/* 5. BOTANICAL MINT (Light & Dark) */
+[data-theme="botanical-mint"] {
+  --background: #fafcfb;
+  --foreground: #0d1b16;
+  --card: #f0f5f3;
+  --card-foreground: #0d1b16;
+  --popover: #fafcfb;
+  --popover-foreground: #0d1b16;
+  --primary: #059669;
+  --primary-foreground: #ffffff;
+  --secondary: #e2ece8;
+  --secondary-foreground: #0d1b16;
+  --muted: #e2ece8;
+  --muted-foreground: #4b635a;
+  --accent: #d1fae5;
+  --accent-foreground: #065f46;
+  --border: #d8e5e0;
+  --input: #d8e5e0;
+  --ring: #059669;
+  --sidebar: #f0f5f3;
+  --sidebar-foreground: #0d1b16;
+  --sidebar-primary: #059669;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #d1fae5;
+  --sidebar-accent-foreground: #065f46;
+  --sidebar-border: #d8e5e0;
+  --sidebar-ring: #059669;
+}
+
+.dark[data-theme="botanical-mint"] {
+  --background: #09110e;
+  --foreground: #ecfdf5;
+  --card: #101c17;
+  --card-foreground: #ecfdf5;
+  --popover: #101c17;
+  --popover-foreground: #ecfdf5;
+  --primary: #34d399;
+  --primary-foreground: #06281e;
+  --secondary: #182b23;
+  --secondary-foreground: #ecfdf5;
+  --muted: #182b23;
+  --muted-foreground: #8fb3a5;
+  --accent: #133126;
+  --accent-foreground: #34d399;
+  --border: #1b2e26;
+  --input: #1b2e26;
+  --ring: #34d399;
+  --sidebar: #101c17;
+  --sidebar-foreground: #ecfdf5;
+  --sidebar-primary: #34d399;
+  --sidebar-primary-foreground: #06281e;
+  --sidebar-accent: #133126;
+  --sidebar-accent-foreground: #34d399;
+  --sidebar-border: #1b2e26;
+  --sidebar-ring: #34d399;
+}
+
+/* 6. SOLAR BRASS (Light & Dark) */
+[data-theme="solar-brass"] {
+  --background: #fcfbf9;
+  --foreground: #181611;
+  --card: #f5f2eb;
+  --card-foreground: #181611;
+  --popover: #fcfbf9;
+  --popover-foreground: #181611;
+  --primary: #d97706;
+  --primary-foreground: #ffffff;
+  --secondary: #ede8dc;
+  --secondary-foreground: #181611;
+  --muted: #ede8dc;
+  --muted-foreground: #5c5647;
+  --accent: #fef3c7;
+  --accent-foreground: #92400e;
+  --border: #e6dfd1;
+  --input: #e6dfd1;
+  --ring: #d97706;
+  --sidebar: #f5f2eb;
+  --sidebar-foreground: #181611;
+  --sidebar-primary: #d97706;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #fef3c7;
+  --sidebar-accent-foreground: #92400e;
+  --sidebar-border: #e6dfd1;
+  --sidebar-ring: #d97706;
+}
+
+.dark[data-theme="solar-brass"] {
+  --background: #11100c;
+  --foreground: #faf8f5;
+  --card: #1a1813;
+  --card-foreground: #faf8f5;
+  --popover: #1a1813;
+  --popover-foreground: #faf8f5;
+  --primary: #f59e0b;
+  --primary-foreground: #11100c;
+  --secondary: #26231c;
+  --secondary-foreground: #faf8f5;
+  --muted: #26231c;
+  --muted-foreground: #a69f8e;
+  --accent: #2e2410;
+  --accent-foreground: #fbbf24;
+  --border: #29251d;
+  --input: #29251d;
+  --ring: #f59e0b;
+  --sidebar: #1a1813;
+  --sidebar-foreground: #faf8f5;
+  --sidebar-primary: #f59e0b;
+  --sidebar-primary-foreground: #11100c;
+  --sidebar-accent: #2e2410;
+  --sidebar-accent-foreground: #fbbf24;
+  --sidebar-border: #29251d;
+  --sidebar-ring: #f59e0b;
 }
 
 @layer base {
+
+  /* Fixed '-' typo to '*' so border and outline tokens apply properly */
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
+
   html {
     @apply font-sans;
   }
+
+  /* Pointer cursor for all interactive buttons and links */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
 }
 
-
 /* Navbar, Footer hide for sign-in, sign-up page */
-body:has(.AuthfullScreen) header, body:has(.AuthfullScreen) footer{
+body:has(.AuthfullScreen) header,
+body:has(.AuthfullScreen) footer {
   display: none;
 }
